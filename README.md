@@ -25,21 +25,24 @@ python Afk_finder.py
 
 
 #### Available Flags
-List of Available Categories\
----------------------------------------------------------------------------------------------------------------------\
-Long Name     | Alias     | Alt Alias\
----------------------------------------------------------------------------------------------------------------------\
-collecting    |   co      | Collect\
-crafting      |   cr      | craft\
-decanting     |    d      | decant\
-enchanting    |    e      | enchant\
-fletching     |    f      | fletch\
-herblore      |           | herb\
-making        |    m      | making\
-smithing      |    s      | smith\
----------------------------------------------------------------------------------------------------------------------\
-Long argument|Short Alias | Description                                   | Usage\
----------------------------------------------------------------------------------------------------------------------\
-| -all        |    -a      | Displays every method sorted by Profit        | python Afk_finder.py -a\
-| -include    |    -i      | Sorts out all methods not specifically listed | python Afk_finder.py -include <Category>\
-| -exclude    |    -e      | Sorts out only methods specifically listed    | python Afk_finder.py -exclude <Category>\
+```text
+List of Available Categories
+---------------------------------------------------------------------------------------------------------------------
+Long Name     | Alias     | Alt Alias
+---------------------------------------------------------------------------------------------------------------------
+collecting    |   co      | Collect
+crafting      |   cr      | craft
+decanting     |    d      | decant
+enchanting    |    e      | enchant
+fletching     |    f      | fletch
+herblore      |           | herb
+making        |    m      | making
+smithing      |    s      | smith
+---------------------------------------------------------------------------------------------------------------------
+Long argument | Short Alias | Description                                   | Usage
+---------------------------------------------------------------------------------------------------------------------
+-all          |     -a      | Displays every method sorted by Profit        | python Afk_finder.py -a
+-include      |     -i      | Sorts out all methods not specifically listed | python Afk_finder.py -include <Category>
+-exclude      |     -e      | Sorts out only methods specifically listed    | python Afk_finder.py -exclude <Category>
+```
+
