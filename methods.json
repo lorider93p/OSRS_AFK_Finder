@@ -1,0 +1,1903 @@
+[
+  {
+    "method": "Smithing Bronze Dart Tips",
+    "product": {
+      "819": 270
+    },
+    "materials": {
+      "2349": 27
+    },
+    "time": {
+      "ticks": 90
+    }
+  },
+  {
+    "method": "Smithing Iron Dart Tips",
+    "product": {
+      "820": 270
+    },
+    "materials": {
+      "2351": 27
+    },
+    "time": {
+      "ticks": 90
+    }
+  },
+  {
+    "method": "Smithing Steel Dart Tips",
+    "product": {
+      "821": 270
+    },
+    "materials": {
+      "2353": 27
+    },
+    "time": {
+      "ticks": 90
+    }
+  },
+  {
+    "method": "Smithing Mithril Dart Tips",
+    "product": {
+      "822": 270
+    },
+    "materials": {
+      "2359": 27
+    },
+    "time": {
+      "ticks": 90
+    }
+  },
+  {
+    "method": "Smithing Adamant Dart Tips",
+    "product": {
+      "823": 270
+    },
+    "materials": {
+      "2361": 27
+    },
+    "time": {
+      "ticks": 90
+    }
+  },
+  {
+    "method": "Smithing Runite Dart Tips",
+    "product": {
+      "824": 270
+    },
+    "materials": {
+      "2363": 27
+    },
+    "time": {
+      "ticks": 90
+    }
+  },
+  {
+    "method": "Mixing Prayer Potions",
+    "product": {
+      "139": 14
+    },
+    "materials": {
+      "99": 14,
+      "231": 14
+    },
+    "time": {
+      "ticks": 17
+    }
+  },
+  {
+    "method": "Mixing Saradomin Brew",
+    "product": {
+      "6687": 14
+    },
+    "materials": {
+      "3002": 14,
+      "6693": 14
+    },
+    "time": {
+      "ticks": 17
+    }
+  },
+  {
+    "method": "Mixing Stamina Potion(1)",
+    "product": {
+      "12631": 27
+    },
+    "materials": {
+      "3022": 27,
+      "12640": 27
+    },
+    "time": {
+      "ticks": 33
+    }
+  },
+  {
+    "method": "Mixing Stamina Potion(2)",
+    "product": {
+      "12629": 27
+    },
+    "materials": {
+      "3020": 27,
+      "12640": 54
+    },
+    "time": {
+      "ticks": 33
+    }
+  },
+  {
+    "method": "Mixing Stamina Potion(3)",
+    "product": {
+      "12627": 27
+    },
+    "materials": {
+      "3018": 27,
+      "12640": 81
+    },
+    "time": {
+      "ticks": 33
+    }
+  },
+  {
+    "method": "Mixing Stamina Potion(4)",
+    "product": {
+      "12625": 27
+    },
+    "materials": {
+      "3016": 27,
+      "12640": 108
+    },
+    "time": {
+      "ticks": 33
+    }
+  },
+  {
+    "method": "Mixing Super Restore",
+    "product": {
+      "3026": 14
+    },
+    "materials": {
+      "223": 14,
+      "3004": 14
+    },
+    "time": {
+      "ticks": 17
+    }
+  },
+  {
+    "method": "Fletching Headless Arrows",
+    "product": {
+      "53": 150
+    },
+    "materials": {
+      "52": 150,
+      "314": 150
+    },
+    "time": {
+      "ticks": 12
+    }
+  },
+  {
+    "method": "Fletching Arrow Shafts",
+    "product": {
+      "52": 15
+    },
+    "materials": {
+      "1511": 1
+    },
+    "time": {
+      "ticks": 48
+    }
+  },
+  {
+    "method": "Fletching Wooden Shortbow",
+    "product": {
+      "50": 1
+    },
+    "materials": {
+      "1511": 1
+    },
+    "time": {
+      "ticks": 49
+    }
+  },
+  {
+    "method": "Fletching Wooden Longbow",
+    "product": {
+      "48": 1
+    },
+    "materials": {
+      "1511": 1
+    },
+    "time": {
+      "ticks": 49
+    }
+  },
+  {
+    "method": "Fletching Oak Arrow Shafts",
+    "product": {
+      "52": 30
+    },
+    "materials": {
+      "1521": 1
+    },
+    "time": {
+      "ticks": 48
+    }
+  },
+  {
+    "method": "Fletching Oak Shortbow",
+    "product": {
+      "56": 1
+    },
+    "materials": {
+      "1521": 1
+    },
+    "time": {
+      "ticks": 49
+    }
+  },
+  {
+    "method": "Fletching Oak Longbow",
+    "product": {
+      "48": 1
+    },
+    "materials": {
+      "1521": 1
+    },
+    "time": {
+      "ticks": 49
+    }
+  },
+  {
+    "method": "Fletching Willow Arrow Shafts",
+    "product": {
+      "52": 45
+    },
+    "materials": {
+      "1519": 1
+    },
+    "time": {
+      "ticks": 48
+    }
+  },
+  {
+    "method": "Fletching Willow Shortbow",
+    "product": {
+      "60": 1
+    },
+    "materials": {
+      "1519": 1
+    },
+    "time": {
+      "ticks": 49
+    }
+  },
+  {
+    "method": "Fletching Willow Longbow",
+    "product": {
+      "58": 1
+    },
+    "materials": {
+      "1519": 1
+    },
+    "time": {
+      "ticks": 49
+    }
+  },
+  {
+    "method": "Fletching Maple Arrow Shafts",
+    "product": {
+      "52": 60
+    },
+    "materials": {
+      "1517": 1
+    },
+    "time": {
+      "ticks": 48
+    }
+  },
+  {
+    "method": "Fletching Maple Shortbow",
+    "product": {
+      "64": 1
+    },
+    "materials": {
+      "1517": 1
+    },
+    "time": {
+      "ticks": 49
+    }
+  },
+  {
+    "method": "Fletching Maple Longbow",
+    "product": {
+      "62": 1
+    },
+    "materials": {
+      "1517": 1
+    },
+    "time": {
+      "ticks": 49
+    }
+  },
+  {
+    "method": "Fletching Yew Arrow Shafts",
+    "product": {
+      "52": 75
+    },
+    "materials": {
+      "1515": 1
+    },
+    "time": {
+      "ticks": 48
+    }
+  },
+  {
+    "method": "Fletching Yew Shortbow",
+    "product": {
+      "68": 1
+    },
+    "materials": {
+      "1515": 1
+    },
+    "time": {
+      "ticks": 49
+    }
+  },
+  {
+    "method": "Fletching Yew Longbow",
+    "product": {
+      "66": 1
+    },
+    "materials": {
+      "1515": 1
+    },
+    "time": {
+      "ticks": 49
+    }
+  },
+  {
+    "method": "Fletching Magic Arrow Shafts",
+    "product": {
+      "52": 90
+    },
+    "materials": {
+      "1513": 1
+    },
+    "time": {
+      "ticks": 48
+    }
+  },
+  {
+    "method": "Fletching Magic Shortbow",
+    "product": {
+      "72": 1
+    },
+    "materials": {
+      "1513": 1
+    },
+    "time": {
+      "ticks": 49
+    }
+  },
+  {
+    "method": "Fletching Magic Longbow",
+    "product": {
+      "70": 1
+    },
+    "materials": {
+      "1513": 1
+    },
+    "time": {
+      "ticks": 49
+    }
+  },
+  {
+    "method": "Enchanting Ring of Recoil",
+    "product": {
+      "2550": 27
+    },
+    "materials": {
+      "564": 27,
+      "1637": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Games Necklace(8)",
+    "product": {
+      "3853": 27
+    },
+    "materials": {
+      "564": 27,
+      "1654": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Bracelet of Clay",
+    "product": {
+      "11074": 27
+    },
+    "materials": {
+      "564": 27,
+      "11071": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Amulet of Magic",
+    "product": {
+      "1727": 27
+    },
+    "materials": {
+      "564": 27,
+      "1694": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Ring of pursuit",
+    "product": {
+      "21126": 27
+    },
+    "materials": {
+      "564": 27,
+      "21081": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Dodgy necklace",
+    "product": {
+      "21143": 27
+    },
+    "materials": {
+      "564": 27,
+      "21102": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Expeditious bracelet",
+    "product": {
+      "21177": 27
+    },
+    "materials": {
+      "564": 27,
+      "21117": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Amulet of bounty",
+    "product": {
+      "21156": 27
+    },
+    "materials": {
+      "564": 27,
+      "21108": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Ring of dueling(8)",
+    "product": {
+      "2552": 27
+    },
+    "materials": {
+      "564": 27,
+      "1639": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Binding necklace",
+    "product": {
+      "5521": 27
+    },
+    "materials": {
+      "564": 27,
+      "1656": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Castle wars bracelet",
+    "product": {
+      "11079": 27
+    },
+    "materials": {
+      "564": 27,
+      "11076": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Amulet of defence",
+    "product": {
+      "1729": 27
+    },
+    "materials": {
+      "564": 27,
+      "1696": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Ring of returning",
+    "product": {
+      "21129": 27
+    },
+    "materials": {
+      "564": 27,
+      "21084": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Necklace of passage(5)",
+    "product": {
+      "21146": 27
+    },
+    "materials": {
+      "564": 27,
+      "21105": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Flamtaer bracelet",
+    "product": {
+      "21180": 27
+    },
+    "materials": {
+      "564": 27,
+      "21120": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Amulet of chemistry",
+    "product": {
+      "21160": 27
+    },
+    "materials": {
+      "564": 27,
+      "21111": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Ring of forging",
+    "product": {
+      "2568": 27
+    },
+    "materials": {
+      "564": 27,
+      "1641": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Digsite pendant(5)",
+    "product": {
+      "11188": 27
+    },
+    "materials": {
+      "564": 27,
+      "1658": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Inoculation bracelet",
+    "product": {
+      "11088": 27
+    },
+    "materials": {
+      "564": 27,
+      "11085": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Amulet of strength",
+    "product": {
+      "1725": 27
+    },
+    "materials": {
+      "564": 27,
+      "1698": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Efaritay's aid",
+    "product": {
+      "21132": 27
+    },
+    "materials": {
+      "564": 27,
+      "21087": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Necklace of faith",
+    "product": {
+      "21149": 27
+    },
+    "materials": {
+      "564": 27,
+      "21099": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Bracelet of slaughter",
+    "product": {
+      "21183": 27
+    },
+    "materials": {
+      "564": 27,
+      "21123": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Burning amulet(5)",
+    "product": {
+      "21166": 27
+    },
+    "materials": {
+      "564": 27,
+      "21114": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Ring of life",
+    "product": {
+      "2570": 27
+    },
+    "materials": {
+      "564": 27,
+      "1643": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Phoenix necklace",
+    "product": {
+      "11090": 27
+    },
+    "materials": {
+      "564": 27,
+      "1660": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Abyssal bracelet",
+    "product": {
+      "11095": 27
+    },
+    "materials": {
+      "564": 27,
+      "11092": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Amulet of power",
+    "product": {
+      "1731": 27
+    },
+    "materials": {
+      "564": 27,
+      "1700": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Ring of wealth",
+    "product": {
+      "2572": 27
+    },
+    "materials": {
+      "564": 27,
+      "1645": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Skills necklace(4)",
+    "product": {
+      "11105": 27
+    },
+    "materials": {
+      "564": 27,
+      "1664": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Combat bracelet",
+    "product": {
+      "11118": 27
+    },
+    "materials": {
+      "564": 27,
+      "11115": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Enchanting Amulet of glory",
+    "product": {
+      "1704": 27
+    },
+    "materials": {
+      "564": 27,
+      "1702": 27
+    },
+    "time": {
+      "ticks": 114
+    }
+  },
+  {
+    "method": "Decant Agility potion",
+    "product": {
+      "3032": 3
+    },
+    "materials": {
+      "3034": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Ancient brew",
+    "product": {
+      "26340": 3
+    },
+    "materials": {
+      "26342": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Anti-venom",
+    "product": {
+      "12905": 3
+    },
+    "materials": {
+      "12907": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Anti-venom+",
+    "product": {
+      "12913": 3
+    },
+    "materials": {
+      "12915": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Antidote+",
+    "product": {
+      "5943": 3
+    },
+    "materials": {
+      "5945": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Antidote++",
+    "product": {
+      "5952": 3
+    },
+    "materials": {
+      "5954": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Antifire potion",
+    "product": {
+      "2452": 3
+    },
+    "materials": {
+      "2454": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Antipoison",
+    "product": {
+      "2446": 3
+    },
+    "materials": {
+      "175": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Armadyl brew",
+    "product": {
+      "31650": 3
+    },
+    "materials": {
+      "31653": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Attack potion",
+    "product": {
+      "2428": 3
+    },
+    "materials": {
+      "121": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Bastion potion",
+    "product": {
+      "22461": 3
+    },
+    "materials": {
+      "22464": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Battlemage potion",
+    "product": {
+      "22449": 3
+    },
+    "materials": {
+      "22452": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Blighted overload",
+    "product": {
+      "29631": 3
+    },
+    "materials": {
+      "29634": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Combat potion",
+    "product": {
+      "9739": 3
+    },
+    "materials": {
+      "9741": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Compost potion",
+    "product": {
+      "6470": 3
+    },
+    "materials": {
+      "6472": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Defence potion",
+    "product": {
+      "2432": 3
+    },
+    "materials": {
+      "133": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Divine bastion potion",
+    "product": {
+      "24635": 3
+    },
+    "materials": {
+      "24638": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Divine battlemage potion",
+    "product": {
+      "24623": 3
+    },
+    "materials": {
+      "24626": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Divine magic potion",
+    "product": {
+      "23745": 3
+    },
+    "materials": {
+      "23748": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Divine ranging potion",
+    "product": {
+      "23733": 3
+    },
+    "materials": {
+      "23736": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Divine super attack potion",
+    "product": {
+      "23697": 3
+    },
+    "materials": {
+      "23700": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Divine super combat potion",
+    "product": {
+      "23685": 3
+    },
+    "materials": {
+      "23688": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Divine super defence potion",
+    "product": {
+      "23721": 3
+    },
+    "materials": {
+      "23724": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Divine super strength potion",
+    "product": {
+      "23709": 3
+    },
+    "materials": {
+      "23712": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Energy potion",
+    "product": {
+      "3008": 3
+    },
+    "materials": {
+      "3010": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Extended anti-venom+",
+    "product": {
+      "29824": 3
+    },
+    "materials": {
+      "29827": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Extended antifire",
+    "product": {
+      "11951": 3
+    },
+    "materials": {
+      "11953": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Extended stamina potion",
+    "product": {
+      "31638": 3
+    },
+    "materials": {
+      "31641": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Extended super antifire",
+    "product": {
+      "22209": 3
+    },
+    "materials": {
+      "22212": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Extreme energy potion",
+    "product": {
+      "31614": 3
+    },
+    "materials": {
+      "31617": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Fishing potion",
+    "product": {
+      "2438": 3
+    },
+    "materials": {
+      "151": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Forgotten brew",
+    "product": {
+      "27629": 3
+    },
+    "materials": {
+      "27632": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Goading potion",
+    "product": {
+      "30137": 3
+    },
+    "materials": {
+      "30140": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Guthix balance",
+    "product": {
+      "7660": 3
+    },
+    "materials": {
+      "7662": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Guthix rest",
+    "product": {
+      "4417": 3
+    },
+    "materials": {
+      "4419": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Haemostatic dressing",
+    "product": {
+      "31590": 3
+    },
+    "materials": {
+      "31593": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Hunter potion",
+    "product": {
+      "9998": 3
+    },
+    "materials": {
+      "10000": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Magic potion",
+    "product": {
+      "3040": 3
+    },
+    "materials": {
+      "3042": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Menaphite remedy",
+    "product": {
+      "27202": 3
+    },
+    "materials": {
+      "27205": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Olive oil",
+    "product": {
+      "3422": 3
+    },
+    "materials": {
+      "3424": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Prayer potion",
+    "product": {
+      "2434": 3
+    },
+    "materials": {
+      "139": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Prayer regeneration potion",
+    "product": {
+      "30125": 3
+    },
+    "materials": {
+      "30128": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Ranging potion",
+    "product": {
+      "2444": 3
+    },
+    "materials": {
+      "169": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Relicym's balm",
+    "product": {
+      "4842": 3
+    },
+    "materials": {
+      "4844": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Restore potion",
+    "product": {
+      "2430": 3
+    },
+    "materials": {
+      "127": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Sacred oil",
+    "product": {
+      "3430": 3
+    },
+    "materials": {
+      "3432": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Sanfew serum",
+    "product": {
+      "10925": 3
+    },
+    "materials": {
+      "10927": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Saradomin brew",
+    "product": {
+      "6685": 3
+    },
+    "materials": {
+      "6687": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Serum 207",
+    "product": {
+      "3408": 3
+    },
+    "materials": {
+      "3410": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Stamina potion",
+    "product": {
+      "12625": 3
+    },
+    "materials": {
+      "12627": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Strength potion",
+    "product": {
+      "113": 3
+    },
+    "materials": {
+      "115": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Super antifire potion",
+    "product": {
+      "21978": 3
+    },
+    "materials": {
+      "21981": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Super attack",
+    "product": {
+      "2436": 3
+    },
+    "materials": {
+      "145": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Super combat potion",
+    "product": {
+      "12695": 3
+    },
+    "materials": {
+      "12697": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Super defence",
+    "product": {
+      "2442": 3
+    },
+    "materials": {
+      "163": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Super energy",
+    "product": {
+      "3016": 3
+    },
+    "materials": {
+      "3018": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Super fishing potion",
+    "product": {
+      "31602": 3
+    },
+    "materials": {
+      "31605": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Super hunter potion",
+    "product": {
+      "31626": 3
+    },
+    "materials": {
+      "31629": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Super restore",
+    "product": {
+      "3024": 3
+    },
+    "materials": {
+      "3026": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Super strength",
+    "product": {
+      "2440": 3
+    },
+    "materials": {
+      "157": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Superantipoison",
+    "product": {
+      "2448": 3
+    },
+    "materials": {
+      "181": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Decant Zamorak brew",
+    "product": {
+      "2450": 3
+    },
+    "materials": {
+      "189": 4
+    },
+    "time": {
+      "ticks": 10
+    }
+  },
+  {
+    "method": "Crafting Gold Rings",
+    "product": {
+      "1635": 27
+    },
+    "materials": {
+      "2357": 27
+    },
+    "time": {
+      "ticks": 65
+    }
+  },
+  {
+    "method": "Crafting Gold Necklaces",
+    "product": {
+      "1654": 27
+    },
+    "materials": {
+      "2357": 27
+    },
+    "time": {
+      "ticks": 65
+    }
+  },
+  {
+    "method": "Crafting Gold Amulet (u)",
+    "product": {
+      "1673": 27
+    },
+    "materials": {
+      "2357": 27
+    },
+    "time": {
+      "ticks": 65
+    }
+  },
+  {
+    "method": "Crafting Gold Bracelet",
+    "product": {
+      "11069": 27
+    },
+    "materials": {
+      "2357": 27
+    },
+    "time": {
+      "ticks": 65
+    }
+  },
+  {
+    "method": "Crafting Sapphire Rings",
+    "product": {
+      "1637": 13
+    },
+    "materials": {
+      "1607": 13,
+      "2357": 13
+    },
+    "time": {
+      "ticks": 65
+    }
+  },
+  {
+    "method": "Crafting Sapphire Necklaces",
+    "product": {
+      "1656": 13
+    },
+    "materials": {
+      "1607": 13,
+      "2357": 13
+    },
+    "time": {
+      "ticks": 65
+    }
+  },
+  {
+    "method": "Crafting Sapphire Amulet (u)",
+    "product": {
+      "1675": 13
+    },
+    "materials": {
+      "1607": 13,
+      "2357": 13
+    },
+    "time": {
+      "ticks": 65
+    }
+  },
+  {
+    "method": "Crafting Sapphire Bracelet",
+    "product": {
+      "11071": 13
+    },
+    "materials": {
+      "1607": 13,
+      "2357": 13
+    },
+    "time": {
+      "ticks": 65
+    }
+  },
+  {
+    "method": "Crafting Emerald Rings",
+    "product": {
+      "1639": 13
+    },
+    "materials": {
+      "1605": 13,
+      "2357": 13
+    },
+    "time": {
+      "ticks": 65
+    }
+  },
+  {
+    "method": "Crafting Emerald Necklaces",
+    "product": {
+      "1658": 13
+    },
+    "materials": {
+      "1605": 13,
+      "2357": 13
+    },
+    "time": {
+      "ticks": 65
+    }
+  },
+  {
+    "method": "Crafting Emerald Amulet (u)",
+    "product": {
+      "1677": 13
+    },
+    "materials": {
+      "1605": 13,
+      "2357": 13
+    },
+    "time": {
+      "ticks": 65
+    }
+  },
+  {
+    "method": "Crafting Emerald Bracelet",
+    "product": {
+      "11076": 13
+    },
+    "materials": {
+      "1605": 13,
+      "2357": 13
+    },
+    "time": {
+      "ticks": 65
+    }
+  },
+  {
+    "method": "Crafting Ruby Rings",
+    "product": {
+      "1641": 13
+    },
+    "materials": {
+      "1603": 13,
+      "2357": 13
+    },
+    "time": {
+      "ticks": 65
+    }
+  },
+  {
+    "method": "Crafting Ruby Necklaces",
+    "product": {
+      "1658": 13
+    },
+    "materials": {
+      "1603": 13,
+      "2357": 13
+    },
+    "time": {
+      "ticks": 65
+    }
+  },
+  {
+    "method": "Crafting Ruby Amulet (u)",
+    "product": {
+      "1679": 13
+    },
+    "materials": {
+      "1603": 13,
+      "2357": 13
+    },
+    "time": {
+      "ticks": 65
+    }
+  },
+  {
+    "method": "Crafting Ruby Bracelet",
+    "product": {
+      "11085": 13
+    },
+    "materials": {
+      "1603": 13,
+      "2357": 13
+    },
+    "time": {
+      "ticks": 65
+    }
+  },
+  {
+    "method": "Crafting Diamond Rings",
+    "product": {
+      "1643": 13
+    },
+    "materials": {
+      "1601": 13,
+      "2357": 13
+    },
+    "time": {
+      "ticks": 65
+    }
+  },
+  {
+    "method": "Crafting Diamond Necklaces",
+    "product": {
+      "1660": 13
+    },
+    "materials": {
+      "1601": 13,
+      "2357": 13
+    },
+    "time": {
+      "ticks": 65
+    }
+  },
+  {
+    "method": "Crafting Diamond Amulet (u)",
+    "product": {
+      "1681": 13
+    },
+    "materials": {
+      "1601": 13,
+      "2357": 13
+    },
+    "time": {
+      "ticks": 65
+    }
+  },
+  {
+    "method": "Crafting Diamond Bracelet",
+    "product": {
+      "11092": 13
+    },
+    "materials": {
+      "1601": 13,
+      "2357": 13
+    },
+    "time": {
+      "ticks": 65
+    }
+  },
+  {
+    "method": "Crafting Dragonstone Rings",
+    "product": {
+      "1645": 13
+    },
+    "materials": {
+      "1615": 13,
+      "2357": 13
+    },
+    "time": {
+      "ticks": 65
+    }
+  },
+  {
+    "method": "Crafting Dragonstone Necklaces",
+    "product": {
+      "1662": 13
+    },
+    "materials": {
+      "1615": 13,
+      "2357": 13
+    },
+    "time": {
+      "ticks": 65
+    }
+  },
+  {
+    "method": "Crafting Dragonstone Amulet (u)",
+    "product": {
+      "1683": 13
+    },
+    "materials": {
+      "1615": 13,
+      "2357": 13
+    },
+    "time": {
+      "ticks": 65
+    }
+  },
+  {
+    "method": "Crafting Dragonstone Bracelet",
+    "product": {
+      "11115": 13
+    },
+    "materials": {
+      "1615": 13,
+      "2357": 13
+    },
+    "time": {
+      "ticks": 65
+    }
+  },
+  {
+    "method": "Creating Barrows Tablets",
+    "product": {
+      "19629": 25
+    },
+    "materials": {
+      "563": 50,
+      "565": 25,
+      "566": 50
+    },
+    "time": {
+      "ticks": 380
+    }
+  },
+  {
+    "method": "Creating Fenkenstrain's Tablets",
+    "product": {
+      "19621": 25
+    },
+    "materials": {
+      "557": 25,
+      "563": 25,
+      "566": 25
+    },
+    "time": {
+      "ticks": 380
+    }
+  },
+  {
+    "method": "Collecting Snape Grass",
+    "product": {
+      "231": 27
+    },
+    "materials": {
+      "563": 2,
+      "9075": 4
+    },
+    "time": {
+      "ticks": 100
+    }
+  }
+]
