@@ -9,8 +9,6 @@ TODO:
 	2. Add Level requirements to Each Method.
 	3. Add ability to add username to script through an argument and save the username for future runs.
 	4. Compare Player levels to requirements to optionally filter out methods you cant currently do.
-	5. Thread the Requests to speed up initialization of the script. 
-	6. Change script to sort by profit/time rather than raw profit
 
 ### Command Line Interface
 
@@ -19,7 +17,7 @@ python Afk_finder.py
 ```
 Example
 ```bash
-python3 Afk_finder.py -a -e decant
+python3 Afk_finder.py -e decant enchant -a
 ```
 
 
