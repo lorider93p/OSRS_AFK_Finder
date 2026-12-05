@@ -14,11 +14,13 @@ TODO:
 
 ### Command Line Interface
 
-You can run the script directly from your terminal.
 ```bash
 python Afk_finder.py
 ```
-
+Example
+```bash
+python3 Afk_finder.py -a -e decant
+```
 
 
 
