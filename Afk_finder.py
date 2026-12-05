@@ -1,3 +1,4 @@
+from concurrent.futures import ThreadPoolExecutor
 import argparse
 import json
 import requests
@@ -11,20 +12,26 @@ headers = {
     "From": "https://github.com/lorider93p",
 }
 
-# Fetch prices
-(prices_res := requests.get(Prices_API_URL, headers=headers, timeout=10)).raise_for_status()
-prices = prices_res.json().get("data", {})
-
-# Fetch player stats
-(player_res := requests.get(Player_API_URL, params=user_data, headers=headers, timeout=10)).raise_for_status()
-player = player_res.json()
-
-# Fetch methods directly as a Python list
-(afk_res := requests.get(Methods_json_URL, headers=headers, timeout=10)).raise_for_status()
-afk_methods = afk_res.json()
-
 TAX_EXEMPT_IDS = {"8007", "8013", "2552", "8008", "28790", "3853", "8009", "28824", "8010", "8011", "361", "315", "329", "351", "2327", "355", "379", "347", "2142", "2140", "1891", "2309", "365", "808", "886", "558", "807", "884", "806", "882"}
 CATEGORY_ALIASES = {"co": "collecting", "collect": "collecting", "collecting": "collecting", "cr": "crafting", "craft": "crafting", "crafting": "crafting", "d": "decanting", "decant": "decanting", "decanting": "decanting", "e": "enchanting", "enchant": "enchanting", "enchanting": "enchanting", "f": "fletching", "fletch": "fletching", "fletching": "fletching", "herb": "Mixing", "herblore": "Mixing", "m": "Making", "make": "Making", "Making": "Making", "s": "smithing", "smith": "smithing", "smithing": "smithing"}
+
+def fetch_json(session, url, params=None):
+    res = session.get(url, params=params, timeout=10)
+    res.raise_for_status()
+    return res.json()
+
+with requests.Session() as session:
+    session.headers.update(headers)
+    with ThreadPoolExecutor(max_workers=3) as executor:
+        prices_future = executor.submit(fetch_json, session, Prices_API_URL)
+        player_future = executor.submit(
+            fetch_json, session, Player_API_URL, user_data
+        )
+        methods_future = executor.submit(fetch_json, session, Methods_json_URL)
+
+        prices = prices_future.result().get("data", {})
+        player = player_future.result()
+        afk_methods = methods_future.result()
 
 
 def get_prices(item_id):
