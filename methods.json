@@ -151,375 +151,375 @@
     },
     {
         "method"   : "Decanting Agility potion",
-        "product"  : {"3032": 3},
-        "materials": {"3034": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"3032": 1500},
+        "materials": {"3034": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Ancient brew",
-        "product"  : {"26340": 3},
-        "materials": {"26342": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"26340": 1500},
+        "materials": {"26342": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Anti-venom",
-        "product"  : {"12905": 3},
-        "materials": {"12907": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"12905": 1500},
+        "materials": {"12907": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Anti-venom+",
-        "product"  : {"12913": 3},
-        "materials": {"12915": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"12913": 1500},
+        "materials": {"12915": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Antidote+",
-        "product"  : {"5943": 3},
-        "materials": {"5945": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"5943": 1500},
+        "materials": {"5945": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Antidote++",
-        "product"  : {"5952": 3},
-        "materials": {"5954": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"5952": 1500},
+        "materials": {"5954": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Antifire potion",
-        "product"  : {"2452": 3},
-        "materials": {"2454": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"2452": 1500},
+        "materials": {"2454": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Antipoison",
-        "product"  : {"2446": 3},
-        "materials": {"175": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"2446": 1500},
+        "materials": {"175": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Armadyl brew",
-        "product"  : {"31650": 3},
-        "materials": {"31653": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"31650": 1500},
+        "materials": {"31653": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Attack potion",
-        "product"  : {"2428": 3},
-        "materials": {"121": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"2428": 1500},
+        "materials": {"121": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Bastion potion",
-        "product"  : {"22461": 3},
-        "materials": {"22464": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"22461": 1500},
+        "materials": {"22464": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Battlemage potion",
-        "product"  : {"22449": 3},
-        "materials": {"22452": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"22449": 1500},
+        "materials": {"22452": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Blighted overload",
-        "product"  : {"29631": 3},
-        "materials": {"29634": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"29631": 1500},
+        "materials": {"29634": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Combat potion",
-        "product"  : {"9739": 3},
-        "materials": {"9741": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"9739": 1500},
+        "materials": {"9741": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Compost potion",
-        "product"  : {"6470": 3},
-        "materials": {"6472": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"6470": 1500},
+        "materials": {"6472": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Defence potion",
-        "product"  : {"2432": 3},
-        "materials": {"133": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"2432": 1500},
+        "materials": {"133": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Divine bastion potion",
-        "product"  : {"24635": 3},
-        "materials": {"24638": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"24635": 1500},
+        "materials": {"24638": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Divine battlemage potion",
-        "product"  : {"24623": 3},
-        "materials": {"24626": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"24623": 1500},
+        "materials": {"24626": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Divine magic potion",
-        "product"  : {"23745": 3},
-        "materials": {"23748": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"23745": 1500},
+        "materials": {"23748": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Divine ranging potion",
-        "product"  : {"23733": 3},
-        "materials": {"23736": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"23733": 1500},
+        "materials": {"23736": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Divine super attack potion",
-        "product"  : {"23697": 3},
-        "materials": {"23700": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"23697": 1500},
+        "materials": {"23700": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Divine super combat potion",
-        "product"  : {"23685": 3},
-        "materials": {"23688": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"23685": 1500},
+        "materials": {"23688": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Divine super defence potion",
-        "product"  : {"23721": 3},
-        "materials": {"23724": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"23721": 1500},
+        "materials": {"23724": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Divine super strength potion",
-        "product"  : {"23709": 3},
-        "materials": {"23712": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"23709": 1500},
+        "materials": {"23712": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Energy potion",
-        "product"  : {"3008": 3},
-        "materials": {"3010": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"3008": 1500},
+        "materials": {"3010": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Extended anti-venom+",
-        "product"  : {"29824": 3},
-        "materials": {"29827": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"29824": 1500},
+        "materials": {"29827": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Extended antifire",
-        "product"  : {"11951": 3},
-        "materials": {"11953": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"11951": 1500},
+        "materials": {"11953": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Extended stamina potion",
-        "product"  : {"31638": 3},
-        "materials": {"31641": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"31638": 1500},
+        "materials": {"31641": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Extended super antifire",
-        "product"  : {"22209": 3},
-        "materials": {"22212": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"22209": 1500},
+        "materials": {"22212": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Extreme energy potion",
-        "product"  : {"31614": 3},
-        "materials": {"31617": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"31614": 1500},
+        "materials": {"31617": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Fishing potion",
-        "product"  : {"2438": 3},
-        "materials": {"151": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"2438": 1500},
+        "materials": {"151": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Forgotten brew",
-        "product"  : {"27629": 3},
-        "materials": {"27632": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"27629": 1500},
+        "materials": {"27632": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Goading potion",
-        "product"  : {"30137": 3},
-        "materials": {"30140": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"30137": 1500},
+        "materials": {"30140": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Guthix balance",
-        "product"  : {"7660": 3},
-        "materials": {"7662": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"7660": 1500},
+        "materials": {"7662": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Guthix rest",
-        "product"  : {"4417": 3},
-        "materials": {"4419": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"4417": 1500},
+        "materials": {"4419": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Haemostatic dressing",
-        "product"  : {"31590": 3},
-        "materials": {"31593": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"31590": 1500},
+        "materials": {"31593": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Hunter potion",
-        "product"  : {"9998": 3},
-        "materials": {"10000": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"9998": 1500},
+        "materials": {"10000": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Magic potion",
-        "product"  : {"3040": 3},
-        "materials": {"3042": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"3040": 1500},
+        "materials": {"3042": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Menaphite remedy",
-        "product"  : {"27202": 3},
-        "materials": {"27205": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"27202": 1500},
+        "materials": {"27205": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Olive oil",
-        "product"  : {"3422": 3},
-        "materials": {"3424": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"3422": 1500},
+        "materials": {"3424": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Prayer potion",
-        "product"  : {"2434": 3},
-        "materials": {"139": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"2434": 1500},
+        "materials": {"139": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Prayer regeneration potion",
-        "product"  : {"30125": 3},
-        "materials": {"30128": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"30125": 1500},
+        "materials": {"30128": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Ranging potion",
-        "product"  : {"2444": 3},
-        "materials": {"169": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"2444": 1500},
+        "materials": {"169": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Relicym's balm",
-        "product"  : {"4842": 3},
-        "materials": {"4844": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"4842": 1500},
+        "materials": {"4844": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Restore potion",
-        "product"  : {"2430": 3},
-        "materials": {"127": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"2430": 1500},
+        "materials": {"127": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Sacred oil",
-        "product"  : {"3430": 3},
-        "materials": {"3432": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"3430": 1500},
+        "materials": {"3432": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Sanfew serum",
-        "product"  : {"10925": 3},
-        "materials": {"10927": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"10925": 1500},
+        "materials": {"10927": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Saradomin brew",
-        "product"  : {"6685": 3},
-        "materials": {"6687": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"6685": 1500},
+        "materials": {"6687": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Serum 207",
-        "product"  : {"3408": 3},
-        "materials": {"3410": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"3408": 1500},
+        "materials": {"3410": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Stamina potion",
-        "product"  : {"12625": 3},
-        "materials": {"12627": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"12625": 1500},
+        "materials": {"12627": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Strength potion",
-        "product"  : {"113": 3},
-        "materials": {"115": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"113": 1500},
+        "materials": {"115": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Super antifire potion",
-        "product"  : {"21978": 3},
-        "materials": {"21981": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"21978": 1500},
+        "materials": {"21981": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Super attack",
-        "product"  : {"2436": 3},
-        "materials": {"145": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"2436": 1500},
+        "materials": {"145": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Super combat potion",
-        "product"  : {"12695": 3},
-        "materials": {"12697": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"12695": 1500},
+        "materials": {"12697": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Super defence",
-        "product"  : {"2442": 3},
-        "materials": {"163": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"2442": 1500},
+        "materials": {"163": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Super energy",
-        "product"  : {"3016": 3},
-        "materials": {"3018": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"3016": 1500},
+        "materials": {"3018": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Super fishing potion",
-        "product"  : {"31602": 3},
-        "materials": {"31605": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"31602": 1500},
+        "materials": {"31605": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Super hunter potion",
-        "product"  : {"31626": 3},
-        "materials": {"31629": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"31626": 1500},
+        "materials": {"31629": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Super restore",
-        "product"  : {"3024": 3},
-        "materials": {"3026": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"3024": 1500},
+        "materials": {"3026": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Super strength",
-        "product"  : {"2440": 3},
-        "materials": {"157": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"2440": 1500},
+        "materials": {"157": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Superantipoison",
-        "product"  : {"2448": 3},
-        "materials": {"181": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"2448": 1500},
+        "materials": {"181": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Decanting Zamorak brew",
-        "product"  : {"2450": 3},
-        "materials": {"189": 4},
-        "time"     : {"ticks": 10}
+        "product"  : {"2450": 1500},
+        "materials": {"189": 2000},
+        "time"     : {"ticks": 14400}
     },
     {
         "method"   : "Enchanting Abyssal bracelet",
