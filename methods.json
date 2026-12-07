@@ -133,7 +133,7 @@
     },
     {
         "method"   : "Crafting Sapphire Bracelet",
-        "product"  : {"11071": 13},
+        "product"  : {"11072": 13},
         "materials": {"1607": 13, "2357": 13},
         "time"     : {"ticks": 65}
     },
