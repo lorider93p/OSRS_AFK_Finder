@@ -709,7 +709,7 @@
     },
     {
         "method"   : "Enchanting Skills necklace",
-        "product"  : {"11111": 27},
+        "product"  : {"11113": 27},
         "materials": {"564": 27, "1664": 27},
         "time"     : {"ticks": 114}
     },
