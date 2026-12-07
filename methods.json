@@ -708,8 +708,8 @@
         "time"     : {"ticks": 114}
     },
     {
-        "method"   : "Enchanting Skills necklace(4)",
-        "product"  : {"11105": 27},
+        "method"   : "Enchanting Skills necklace",
+        "product"  : {"11111": 27},
         "materials": {"564": 27, "1664": 27},
         "time"     : {"ticks": 114}
     },
